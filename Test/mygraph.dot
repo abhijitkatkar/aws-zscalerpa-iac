@@ -1,0 +1,9 @@
+digraph G {
+  rankdir = "RL";
+  node [shape = rect, fontname = "sans-serif"];
+  "data.aws_ami.lab_ami" [label="data.aws_ami.lab_ami"];
+  "aws_instance.MyEc2" [label="aws_instance.MyEc2"];
+  "aws_security_group.allow_22" [label="aws_security_group.allow_22"];
+  "aws_instance.MyEc2" -> "data.aws_ami.lab_ami";
+  "aws_instance.MyEc2" -> "aws_security_group.allow_22";
+}
